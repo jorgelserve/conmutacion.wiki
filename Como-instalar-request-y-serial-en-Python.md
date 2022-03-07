@@ -9,7 +9,7 @@ Estos son los pasos para instalar paquetes
     ```
 	De lo contrario usa este comando 
     ```bash
-    python3 --version
+    python --version
     ```
 
 2. Para instalar los paquetes ejecuta el siguiente comando
